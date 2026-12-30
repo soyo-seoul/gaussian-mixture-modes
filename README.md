@@ -18,7 +18,7 @@ This figure shows the **lower-bound example before tilting**. It provides no evi
 
 ![Density surface, contour map marking peaks 1–5 together and 6–8 separately, and a close-up of the five peaks along the ridge](lower-bound/figures/atlas.png)
 
-The contour map groups the five central peaks under one label. The bottom panel follows the ridge through them on a nonlinear vertical scale. These five peaks are extremely shallow. Along the ridge, their heights above the neighboring dips range from approximately 1.5 × 10⁻²⁶ to 3.5 × 10⁻²⁵ in normalized density, far below what an ordinary plot can resolve.
+The contour map groups the five central peaks under one label. The bottom panel follows the ridge through them on a nonlinear vertical scale. These five peaks are extremely shallow. Along the ridge, their heights above the neighboring dips range from approximately 1.5 × 10⁻²⁶ to 3.5 × 10⁻²⁵ in normalized density, far below what an ordinary plot can resolve. These values are numerical estimates from the plotting data, not part of the certificate.
 
 A **mode** is a point where the density has a local maximum. Two peaks count separately even if they have the same height. We include degenerate maxima.
 
