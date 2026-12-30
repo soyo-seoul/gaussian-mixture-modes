@@ -2,8 +2,13 @@
 
 A weighted sum of three bell-shaped densities in the plane can have **at least eight peaks**. The exact maximum is open.
 
-- **At least 8 modes, verified in Lean.** See the [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/7c9211c2e98dfe5b1ab567c4a54a0932f5118664/proofs/three-component-bivariate-gaussian-mixture-modes.lean#L1038-L1051) and [construction](lower-bound/README.md).
-- **Proposed upper bound of 40 modes.** Unrefereed and unformalized, with internal AI review only. Read the [manuscript (PDF)](upper-bound/paper/paper.pdf) or [build it from source](upper-bound/paper/README.md).
+| | Previous literature | This repository | Status |
+| --- | --- | --- | --- |
+| Lower bound | 7 ([Kabata, Matsumoto and Okuno](https://arxiv.org/abs/2608.01776v2)) | **8** | Verified in Lean |
+| Upper bound | 196 ([Nguyen](https://arxiv.org/abs/2605.15531v1), with finiteness from [Améndola and Rodriguez](https://arxiv.org/abs/2608.28558v2)) | **40** (proposed) | Unrefereed, not formalized, internal AI review only |
+
+- **Lower bound** — [accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/7c9211c2e98dfe5b1ab567c4a54a0932f5118664/proofs/three-component-bivariate-gaussian-mixture-modes.lean#L1038-L1051) and [construction](lower-bound/README.md).
+- **Proposed upper bound** — [manuscript (PDF)](upper-bound/paper/paper.pdf) and [source](upper-bound/paper/README.md).
 
 ## Where are the eight peaks?
 
@@ -13,7 +18,7 @@ This figure shows the **lower-bound example before tilting**. It provides no evi
 
 ![Density surface, contour map marking peaks 1–5 together and 6–8 separately, and a close-up of the five peaks along the ridge](lower-bound/figures/atlas.png)
 
-The contour map groups the five central peaks under one label. The bottom panel follows the ridge through them on a nonlinear vertical scale.
+The contour map groups the five central peaks under one label. The bottom panel follows the ridge through them on a nonlinear vertical scale. These five peaks are extremely shallow. Along the ridge, their heights above the neighboring dips range from approximately 1.5 × 10⁻²⁶ to 3.5 × 10⁻²⁵ in normalized density, far below what an ordinary plot can resolve.
 
 A **mode** is a point where the density has a local maximum. Two peaks count separately even if they have the same height. We include degenerate maxima.
 
