@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: >-
+  Cite this record for the repository as a whole. For individual results,
+  cite the manuscript or pull request listed below. See README.md for
+  the license that applies to each path.
+title: "How many peaks can three Gaussians make?"
+type: software
+repository-code: "https://github.com/soyo-seoul/gaussian-mixture-modes"
+authors:
+  - name: "@soyo-seoul"
+references:
+  - type: unpublished
+    title: "Counting modes of three bivariate Gaussian components"
+    authors:
+      - name: "@soyo-seoul"
+    notes: "Preprint in upper-bound/paper/paper.pdf. The proposed upper bound has not been formally verified."
+  - type: software-code
+    title: "Open Math Agents PR #414330"
+    authors:
+      - name: "@soyo-seoul"
+    url: "https://github.com/lefttosolve2/open-math-agents/pull/414330"
+    notes: "Accepted Lean proof of the eight-mode lower bound, submitted by @soyo-seoul. Original statement formalized by @IamSteveV."
